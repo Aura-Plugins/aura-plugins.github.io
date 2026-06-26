@@ -1,0 +1,19 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Editor
+.vscode/
+.idea/
+*.suo
+*.user
+
+# Claude
+.claude/
+
+# Logs
+*.log
+
+# Node (if ever needed)
+node_modules/
